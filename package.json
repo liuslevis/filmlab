@@ -1,0 +1,11 @@
+{
+  "name": "filmlab",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Spectral film simulation darkroom (web MVP)",
+  "scripts": {
+    "start": "node server.mjs",
+    "test": "node --test test/*.test.js"
+  }
+}
