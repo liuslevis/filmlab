@@ -22,6 +22,18 @@ npm test         # 胶片模型单元测试
 `film.js` 是纯 JS（无 DOM），把光谱模型烘焙成 33³ 的 log 曝光域 3D LUT，GPU 每像素只做三线性查表。
 胶片参数（`stocks.js`）为手工近似的“风格”模型，不是厂商数据。
 
+## 效果对比（Before / After）
+
+样张 `samples/1.JPG`（缩至 1600px）。After 为 `film.js` 烘焙的 3D LUT（默认参数）+ 轻微颗粒；未含景深、光晕。
+
+| 原图 | Portra 400 | Gold 200 |
+| --- | --- | --- |
+| ![before](docs/before.jpg) | ![portra400](docs/after_portra400.jpg) | ![gold200](docs/after_gold200.jpg) |
+
+| CineStill 800T | Velvia 50 | HP5 Plus 400 |
+| --- | --- | --- |
+| ![cine800t](docs/after_cine800t.jpg) | ![velvia50](docs/after_velvia50.jpg) | ![hp5](docs/after_hp5.jpg) |
+
 ## 已知局限（MVP）
 
 - 输入为 8-bit JPEG/PNG/HEIC（视浏览器）；未接入 RAW 解码与 HDR / Display P3 导出。
