@@ -6,7 +6,7 @@ import { estimateDepth } from './depth.js';
 const $ = (id) => document.getElementById(id);
 const PREVIEW_LONG_SIDE = 1600;
 const F_STOPS = [1.2, 1.4, 2, 2.8, 4, 5.6, 8];
-const SAMPLE_URL = 'samples/7.jpeg';
+const SAMPLE_URL = 'samples/1.JPG';
 
 const state = {
   stock: 'portra400',
@@ -349,7 +349,7 @@ async function init() {
   try {
     const res = await fetch(SAMPLE_URL);
     if (!res.ok) throw new Error(res.statusText);
-    await loadBlob(await res.blob(), '7.jpeg');
+    await loadBlob(await res.blob(), SAMPLE_URL.split('/').pop());
   } catch {
     status('拖入或打开一张照片开始。');
   }

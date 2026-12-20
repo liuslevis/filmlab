@@ -3,10 +3,12 @@
 
 **English** | [中文](#zh)
 
+![FilmLab UI](docs/ui.png)
+
 A browser-only, zero-dependency physical film-simulation darkroom. Photos are processed locally in the browser and never uploaded.
 
 ```bash
-npm start        # http://localhost:5173 (loads samples/7.jpeg by default)
+npm start        # http://localhost:5173 (loads samples/1.JPG by default)
 npm test         # film model unit tests
 ```
 
@@ -62,10 +64,12 @@ Film parameters (`stocks.js`) are hand-tuned "style" approximations, not manufac
 
 [English](#en) | **中文**
 
+![FilmLab UI](docs/ui.png)
+
 纯前端、零依赖的物理胶片模拟暗房。照片全部在浏览器本地处理，不上传。
 
 ```bash
-npm start        # http://localhost:5173 （默认载入 samples/7.jpeg）
+npm start        # http://localhost:5173 （默认载入 samples/1.JPG）
 npm test         # 胶片模型单元测试
 ```
 
